@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\login\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D2AB8570-A320-4120-9664-2AD6DD67B10B}|login\\login.csproj|c:\\users\\riada\\onedrive\\masa\u00FCst\u00FC\\login\\login\\login.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{D2AB8570-A320-4120-9664-2AD6DD67B10B}|login\\login.csproj|solutionrelative:login\\login.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D2AB8570-A320-4120-9664-2AD6DD67B10B}|login\\login.csproj|c:\\users\\riada\\onedrive\\masa\u00FCst\u00FC\\login\\login\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2AB8570-A320-4120-9664-2AD6DD67B10B}|login\\login.csproj|solutionrelative:login\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2AB8570-A320-4120-9664-2AD6DD67B10B}|login\\login.csproj|c:\\users\\riada\\onedrive\\masa\u00FCst\u00FC\\login\\login\\login.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D2AB8570-A320-4120-9664-2AD6DD67B10B}|login\\login.csproj|solutionrelative:login\\login.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,7 +30,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "login",
               "DocumentMoniker": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\login\\login\\login.csproj",
               "RelativeDocumentMoniker": "login\\login.csproj",
@@ -42,12 +42,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "login.cs",
               "DocumentMoniker": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\login\\login\\login.cs",
               "RelativeDocumentMoniker": "login\\login.cs",
-              "ToolTip": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\login\\login\\login.cs*",
-              "RelativeToolTip": "login\\login.cs*",
+              "ToolTip": "C:\\Users\\riada\\OneDrive\\Masa\u00FCst\u00FC\\login\\login\\login.cs",
+              "RelativeToolTip": "login\\login.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-21T20:36:47.079Z",

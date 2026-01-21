@@ -16,6 +16,16 @@
     <PackageTags>c#, Ado.NET , Asp.Core , EntityFarmeWork</PackageTags>
     <NeutralLanguage>en</NeutralLanguage>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+	  <TargetFramework>net8.0</TargetFramework>
+	  <Version>8.0.1</Version>
+
+	  <RepositoryUrl>https://github.com/RiadAliyev38/identityRole</RepositoryUrl>
+	  <RepositoryType>git</RepositoryType>
+	  <PublishRepositoryUrl>true</PublishRepositoryUrl>
+
+	  <IncludeSymbols>true</IncludeSymbols>
+	  <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+	  <EmbedUntrackedSources>true</EmbedUntrackedSources>
   </PropertyGroup>
 
   <ItemGroup>
@@ -23,6 +33,10 @@
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>
     </None>
+
+	  <PackageReference Include="Microsoft.SourceLink.GitHub"
+                      Version="8.0.0"
+                      PrivateAssets="All" />
   </ItemGroup>
 
 </Project>

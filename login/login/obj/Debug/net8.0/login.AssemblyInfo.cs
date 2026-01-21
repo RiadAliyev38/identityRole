@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCopyrightAttribute("CopyRight 2022")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("Noah")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("8.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("8.0.0+abb39fe5fa95d6572064de6e4e6c10270bfacc6d")]
 [assembly: System.Reflection.AssemblyProductAttribute("identityRole")]
 [assembly: System.Reflection.AssemblyTitleAttribute("login")]
 [assembly: System.Reflection.AssemblyVersionAttribute("8.0.0.0")]

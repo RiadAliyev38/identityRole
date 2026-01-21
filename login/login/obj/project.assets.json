@@ -14,11 +14,11 @@
   "project": {
     "version": "8.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\riada\\OneDrive\\Masaüstü\\login\\login\\login.csproj",
+      "projectUniqueName": "C:\\Users\\riada\\OneDrive\\Masaüstü\\identityRole\\login\\login\\login.csproj",
       "projectName": "identityRole",
-      "projectPath": "C:\\Users\\riada\\OneDrive\\Masaüstü\\login\\login\\login.csproj",
+      "projectPath": "C:\\Users\\riada\\OneDrive\\Masaüstü\\identityRole\\login\\login\\login.csproj",
       "packagesPath": "C:\\Users\\riada\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\riada\\OneDrive\\Masaüstü\\login\\login\\obj\\",
+      "outputPath": "C:\\Users\\riada\\OneDrive\\Masaüstü\\identityRole\\login\\login\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
