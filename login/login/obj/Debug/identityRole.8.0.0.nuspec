@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>identityRole</id>
+    <version>8.0.0</version>
+    <title>identityRole</title>
+    <authors>Oliver Jake Noah</authors>
+    <icon>aspp.png</icon>
+    <description>Noah</description>
+    <copyright>CopyRight 2022</copyright>
+    <tags>c#, Ado.NET , Asp.Core , EntityFarmeWork</tags>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\riada\OneDrive\Masaüstü\login\login\bin\Debug\net8.0\login.dll" target="lib\net8.0\login.dll" />
+    <file src="C:\Users\riada\OneDrive\Masaüstü\aspp.png" target="\aspp.png" />
+  </files>
+</package>

@@ -1,0 +1,11 @@
+C:\Users\riada\OneDrive\Masaüstü\login\login\obj\Debug\net8.0\login.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\riada\OneDrive\Masaüstü\login\login\obj\Debug\net8.0\login.AssemblyInfoInputs.cache
+C:\Users\riada\OneDrive\Masaüstü\login\login\obj\Debug\net8.0\login.AssemblyInfo.cs
+C:\Users\riada\OneDrive\Masaüstü\login\login\obj\Debug\net8.0\login.csproj.CoreCompileInputs.cache
+C:\Users\riada\OneDrive\Masaüstü\login\login\bin\Debug\net8.0\login.deps.json
+C:\Users\riada\OneDrive\Masaüstü\login\login\bin\Debug\net8.0\login.dll
+C:\Users\riada\OneDrive\Masaüstü\login\login\bin\Debug\net8.0\login.pdb
+C:\Users\riada\OneDrive\Masaüstü\login\login\obj\Debug\net8.0\login.dll
+C:\Users\riada\OneDrive\Masaüstü\login\login\obj\Debug\net8.0\refint\login.dll
+C:\Users\riada\OneDrive\Masaüstü\login\login\obj\Debug\net8.0\login.pdb
+C:\Users\riada\OneDrive\Masaüstü\login\login\obj\Debug\net8.0\ref\login.dll
